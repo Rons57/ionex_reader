@@ -6,7 +6,6 @@ build-backend = "setuptools.build_meta"
 name = "ionex_reader"
 dynamic = ["version", "description"]
 readme = "README.md"
-readme-content-type = "text/markdown"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [
@@ -40,7 +39,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "numpy>=1.21,<2",
+    "numpy>=1.21",
     "xarray>=0.19",
     "matplotlib>=3.4",
     "cartopy>=0.20",
