@@ -4,7 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ionex_reader"
-dynamic = ["version", "description"]
+dynamic = ["version"]
+description = "IONEX reader"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
@@ -66,4 +67,3 @@ packages = ["ionex_reader"]
 
 [tool.setuptools.dynamic]
 version = {attr = "ionex_reader.ionex.__version__"}
-description = {file = ["README.md"], content-type = "text/markdown"}
